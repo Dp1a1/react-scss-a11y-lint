@@ -1,0 +1,50 @@
+$primary: #4f46e5;
+$error: #dc2626;
+$radius: 8px;
+
+.contact-form {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+
+  &__field { display: flex; flex-direction: column; gap: 0.4rem; }
+
+  &__label { font-size: 0.875rem; font-weight: 600; color: #374151; }
+
+  &__input, &__textarea {
+    padding: 0.6rem 0.8rem;
+    border: 1.5px solid #d1d5db;
+    border-radius: $radius;
+    font-size: 0.95rem;
+    transition: border-color 0.15s;
+
+    &:focus {
+      outline: none;
+      border-color: $primary;
+      box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
+    }
+  }
+
+  &__textarea { resize: vertical; font-family: inherit; }
+
+  &__submit {
+    padding: 0.65rem 1.5rem;
+    background: $primary;
+    color: white;
+    border: none;
+    border-radius: $radius;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    align-self: flex-start;
+
+    &:hover { background: darken($primary, 8%); }
+    &:focus-visible { outline: 2px solid $primary; outline-offset: 3px; }
+  }
+}
