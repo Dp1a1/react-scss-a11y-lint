@@ -1,4 +1,5 @@
 import "./styles/main.scss";
+import ContactForm from "./components/ContactForm";
 
 const features = [
   { id: 1, title: "Accessibility", body: "ARIA roles, labels, and keyboard navigation built-in." },
@@ -29,6 +30,7 @@ export default function App() {
           </div>
         ))}
       </div>
+      <ContactForm onSubmit={(data) => console.log(data)} />
     </main>
   );
 }
